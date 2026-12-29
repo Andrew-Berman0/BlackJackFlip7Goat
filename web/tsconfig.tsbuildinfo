@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/inference/features.ts","./src/inference/mlp.ts","./src/inference/parity.test.ts","./src/inference/types.ts","./src/state/gamereducer.test.ts","./src/state/gamereducer.ts","./src/utils/haptics.ts"],"version":"5.9.3"}
